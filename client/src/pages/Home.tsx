@@ -114,10 +114,10 @@ export default function Home() {
             </motion.div>
             
             <h1 className="text-4xl md:text-5xl font-display text-foreground mb-6 leading-tight">
-              I built something...
+              Hey Vaidangi...
             </h1>
             <p className="text-xl text-muted-foreground mb-12 font-medium">
-              Because normal proposals are way too mainstream for us.
+              I built something because normal proposals are too mainstream for you, Vedu.
             </p>
 
             <Button onClick={() => setScreen("journey")} className="w-full sm:w-auto">
